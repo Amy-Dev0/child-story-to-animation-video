@@ -3,6 +3,46 @@
 A graduation project that empowers children aged 7–12 to transform their imaginative stories into animated videos using AI. 
 
 ---
+Videos of generated animation story in both Arabic and English:
+demo9:
+
+https://github.com/user-attachments/assets/2964be32-76d3-4ab7-9b2c-de04a2d74390
+
+here are a three stories with 2 scene for each,
+demo1: 
+
+https://github.com/user-attachments/assets/b69a73c7-28b3-4eac-837b-95d8280bc2fd
+
+demo2:
+
+https://github.com/user-attachments/assets/df168a40-8b48-4fdf-b61d-f2c021783b77
+
+demo3:
+
+https://github.com/user-attachments/assets/ed27ee44-006b-4fd5-8022-5a9363c43691
+
+demo4:
+
+https://github.com/user-attachments/assets/6d263009-1499-455b-9a90-fe447261a3c9
+
+demo5:
+
+https://github.com/user-attachments/assets/ea8bbf22-28d0-42a6-a41b-de015c96d063
+
+demo6:
+
+https://github.com/user-attachments/assets/e86f6608-05fb-46ca-91c7-35cffaafa721
+
+demo7:
+
+https://github.com/user-attachments/assets/0e7ea1c4-0a85-46e8-a04a-da0eb85b845d
+
+demo8:
+
+https://github.com/user-attachments/assets/f5614da9-d38d-406e-801a-2412046e7fb0
+
+
+
 
 ## 📌 Problem Statement
 
